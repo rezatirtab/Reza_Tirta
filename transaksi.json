@@ -1,0 +1,157 @@
+[
+  {
+    "ID": "TRX-001",
+    "Film": "Avengers: Endgame",
+    "FilmGenre": "Action / Sci-Fi",
+    "FilmRating": 8.4,
+    "Tanggal": "2026-04-02",
+    "Hari": "Kamis",
+    "Jam": "18.15",
+    "Studio": "Studio 3",
+    "Kursi": [
+      "E07",
+      "E08"
+    ],
+    "Subtotal": 130000,
+    "Diskon": 0,
+    "Total": 130000,
+    "Pembayaran": "QRIS",
+    "CreatedAt": "2026-04-01T16:21:14.627Z"
+  },
+  {
+    "ID": "TRX-002",
+    "Film": "Avengers: Endgame",
+    "FilmGenre": "Action / Sci-Fi",
+    "FilmRating": 8.4,
+    "Tanggal": "2026-04-02",
+    "Hari": "Kamis",
+    "Jam": "18.15",
+    "Studio": "Studio 3",
+    "Kursi": [
+      "F06",
+      "F05",
+      "F03",
+      "F04",
+      "H11",
+      "H12"
+    ],
+    "Subtotal": 390000,
+    "Diskon": 0,
+    "Total": 390000,
+    "Pembayaran": "QRIS",
+    "CreatedAt": "2026-04-01T16:22:17.234Z"
+  },
+  {
+    "ID": "TRX-003",
+    "Film": "The Conjuring",
+    "FilmGenre": "Horror / Thriller",
+    "FilmRating": 7.5,
+    "Tanggal": "2026-04-10",
+    "Hari": "Jumat",
+    "Jam": "15.45",
+    "Studio": "Studio 1",
+    "Kursi": [
+      "G05",
+      "G06",
+      "E10",
+      "E09",
+      "E08",
+      "E07",
+      "F05",
+      "F06"
+    ],
+    "Subtotal": 360000,
+    "Diskon": 0,
+    "Total": 360000,
+    "Pembayaran": "QRIS",
+    "CreatedAt": "2026-04-02T06:09:48.777Z"
+  },
+  {
+    "ID": "TRX-004",
+    "Film": "Jumbo",
+    "FilmGenre": "Animasi / Drama",
+    "FilmRating": 7.8,
+    "Tanggal": "2026-04-09",
+    "Hari": "Kamis",
+    "Jam": "20.45",
+    "Studio": "Studio 5",
+    "Kursi": [
+      "H04"
+    ],
+    "Subtotal": 95000,
+    "Diskon": 19000,
+    "Total": 76000,
+    "Pembayaran": "Debit",
+    "CreatedAt": "2026-04-02T06:48:51.229Z"
+  },
+  {
+    "ID": "TRX-005",
+    "Film": "Avengers: Endgame",
+    "FilmGenre": "Action / Sci-Fi",
+    "FilmRating": 8.4,
+    "Tanggal": "2026-04-05",
+    "Hari": "Minggu",
+    "Jam": "13.00",
+    "Studio": "Studio 4",
+    "Kursi": [
+      "E05",
+      "E06",
+      "D08",
+      "E08",
+      "E10",
+      "D09",
+      "E09"
+    ],
+    "Subtotal": 595000,
+    "Diskon": 119000,
+    "Total": 476000,
+    "Pembayaran": "QRIS",
+    "CreatedAt": "2026-04-02T08:45:39.335Z"
+  },
+  {
+    "ID": "TRX-006",
+    "Film": "IT Chapter Two",
+    "FilmGenre": "Horror",
+    "FilmRating": 6.9,
+    "Tanggal": "2026-04-08",
+    "Hari": "Rabu",
+    "Jam": "15.45",
+    "Studio": "Studio 3",
+    "Kursi": [
+      "F06",
+      "F05",
+      "F08",
+      "F07",
+      "F04"
+    ],
+    "Subtotal": 325000,
+    "Diskon": 0,
+    "Total": 325000,
+    "Pembayaran": "QRIS",
+    "CreatedAt": "2026-04-02T08:46:34.675Z"
+  },
+  {
+    "ID": "TRX-007",
+    "Film": "Agak Laen",
+    "FilmGenre": "Komedi / Horor",
+    "FilmRating": 8,
+    "Tanggal": "2026-04-17",
+    "Hari": "Jumat",
+    "Jam": "15.45",
+    "Studio": "Studio 5",
+    "Kursi": [
+      "F04",
+      "F03",
+      "H11",
+      "H12",
+      "G07",
+      "G08",
+      "H06"
+    ],
+    "Subtotal": 665000,
+    "Diskon": 0,
+    "Total": 665000,
+    "Pembayaran": "QRIS",
+    "CreatedAt": "2026-04-02T08:48:58.615Z"
+  }
+]
